@@ -8,8 +8,7 @@
   app containing intentional, realistic vulnerabilities.
 - **`SECURITY_REVIEW.md`** — the full audit report: 9 findings, severity ratings,
   OWASP mapping, and remediation for each.
-- **`fixed_app/`** — the remediated version of the app with every finding fixed,
-  plus Jinja2 templates that autoescape user content.
+- **`fixed_app/`** — the remediated version of the app with every finding fixed.
 
 ## How the review was done
 
